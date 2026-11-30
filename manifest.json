@@ -1,0 +1,14 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "everthedev.github",
+  "orientation": "landscape",
+  "scope": "/https://everthedev.github.io/Prime-Ape/",
+  "short_name": "everthedev.github",
+  "start_url": "/https://everthedev.github.io/Prime-Ape/",
+  "theme_color": "#ffffff",
+  "description": "a game for me and my friend download if u want \n(vibecoded)",
+  "id": "Prime Ape",
+  "lang": "en"
+}
