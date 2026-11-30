@@ -1,0 +1,11 @@
+{
+  "name": "Prime Ape",
+  "short_name": "Prime Ape",
+  "description": "Game for me and a friend download if u want",
+  "start_url": "/Prime-Ape/",
+  "scope": "/Prime-Ape/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
